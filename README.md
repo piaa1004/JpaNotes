@@ -1,10 +1,34 @@
 # JpaNotes
 
-JPA를 공부하면서 정리한 노트입니다.
+JPA를 공부하며 **영속성 컨텍스트 · 연관관계 · N+1 · ID 생성 전략**을 정리한 노트입니다.
+엔티티 생명주기에서 출발해 연관관계 매핑과 cascade를 도메인 모델링(Aggregate) 관점으로 다시 보고, N+1 문제와 ID 생성 전략은 실제 SQL이 나가는 수준까지 따라갑니다.
 
-엔티티 생명주기와 영속성 컨텍스트에서 출발해 연관관계 매핑과 cascade를 도메인 모델링(Aggregate) 관점으로 다시 보고, N+1 문제와 ID 생성 전략은 실제 SQL이 나가는 수준까지 따라갑니다.
+![JPA](https://img.shields.io/badge/JPA-59666C?logo=hibernate&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?logo=hibernate&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?logo=spring&logoColor=white)
+![QueryDSL](https://img.shields.io/badge/QueryDSL-0769AD)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
-노트에서 다룬 내용을 직접 돌려 본 실험 코드는 [JpaLab](https://github.com/piaa1004/JpaLab)에 있습니다.
+> 2025년 6월부터 2026년 3월까지 정리했습니다. 노트에서 다룬 내용을 직접 돌려 본 실험 코드는 [JpaLab](https://github.com/piaa1004/JpaLab)에 있습니다.
+
+<br>
+
+## 목차
+
+- [한눈에 보기](#한눈에-보기)
+- [먼저 읽어 볼 만한 글](#먼저-읽어-볼-만한-글)
+- [전체 노트](#전체-노트)
+
+<br>
+
+## 한눈에 보기
+
+<p align="center">
+  <img src="docs/images/overview.png" alt="노트 지도: JPA 기본 → 연관관계(방향 · FK 위치 · Aggregate · 관계의 강도) → 매핑 · ID 전략 · Spring Data JPA" width="100%">
+</p>
+
+<br>
 
 ## 먼저 읽어 볼 만한 글
 
@@ -17,7 +41,9 @@ JPA를 공부하면서 정리한 노트입니다.
 | [1:1에서 FK를 어디에 둘까](<Associations In JPA/9.1 user and profile table.md>) | User와 Profile 중 누가 외래 키를 가져야 하는가 |
 | [GenerationType.IDENTITY](<JPA Annotations/GeneratedValue/GenerationType.IDENTITY.md>) | IDENTITY 전략에서는 왜 persist 시점에 INSERT가 바로 나가는가 |
 
-## 목차
+<br>
+
+## 전체 노트
 
 ### JPA 기본
 
